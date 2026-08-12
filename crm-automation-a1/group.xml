@@ -1,0 +1,50 @@
+<suite name= "suite">
+
+   <test name= "thread1">
+    
+            <groups>
+                   <run>
+                       <include name= "smoke"/>
+                    </run>    
+               </groups>  
+               
+               
+                 <classes>
+                     <class name= "Types_ofExecution.OrgTest">   
+                         <methods>
+                             <include name="createOrgTest"/>
+                          </methods>
+                     </class>
+                     
+                     
+                      <class name="Types_ofExecution.ContactTest">
+                            <methods>
+                               <include name="createConTest"/>
+                             </methods>
+                          </class>   
+                      
+                      
+                      <class name="Types_ofExecution.LeadTest">
+                             <methods>
+                                 <include name="createLeadTest"/>
+                             </methods>
+                        </class>
+                        
+                        
+               </classes>   
+                      
+                         
+            </test>
+       </suite>  
+
+
+
+
+
+
+
+
+
+
+
+        

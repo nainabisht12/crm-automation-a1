@@ -1,0 +1,7 @@
+{
+	"bro" : "chrome",
+	"url" : "http://localhost:8888/index.php",
+	"un" : "admin",
+	"pwd" : "manager"
+	
+}

@@ -1,0 +1,11 @@
+<suite name= "batch-suite">
+      <test name= "thread1">
+              <classes>
+                    <class name="Types_ofExecution.OrgTest"/>
+            <class name="Types_ofExecution.ContactTest"/>
+            <class name="Types_ofExecution.LeadTest"/>
+        </classes>
+
+      </test>
+      
+      </suite>

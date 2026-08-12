@@ -1,0 +1,17 @@
+<suite name= "suite">
+       <test name= "thread1">
+            <parameter name= "bro" value= "chrome"/>
+            <parameter name= "url" value= "http://localhost:8888/index.php"/>
+            <parameter name= "un" value= "admin"/>
+             <parameter name= "pwd" value= "manager"/>
+             
+             
+             <classes>
+                  <class name="Types_of_Execution_parameters.OrgTest"/>
+             </classes>
+       
+       
+       
+       </test>
+
+</suite>
